@@ -3,14 +3,14 @@ import useIntersectionObserver from "../hooks/useIntersectionObserver";
 const Project = ({ project }) => {
   const [ref, visible] = useIntersectionObserver(0.2);
   return (
-    <div ref={ref} className="card">
+    <div ref={ref} className="card relative">
       <div
-        className={`relative grid grid-cols-5 w-100 h-40 bg-light rounded-xl mb-2 duration-1000 transition-transform hover:-translate-y-5 ${
+        className={`relative grid grid-cols-5 w-[83%] h-40 bg-light rounded-xl mb-2 duration-1000 transition-transform hover:-translate-y-5 ${
           project.righted
             ? `ml-auto mr-32 ${
-                visible ? "translate-x-0" : "translate-x-[110vw]"
+                visible ? "translate-x-15" : "translate-x-[110vw]"
               }`
-            : `ml-32 ${visible ? "translate-x-0" : "translate-x-[-110vw]"}`
+            : `ml-32 ${visible ? "-translate-x-15" : "translate-x-[-110vw]"}`
         }`}
       >
         <div className="col-span-2 h-full flex flex-col-reverse">
@@ -62,7 +62,7 @@ const Project = ({ project }) => {
       <img
         src="/conveyor.svg"
         alt=""
-        className={`absolute ${project.righted ? "-right-50" : "-left-50"}`}
+        className={`w-300 absolute ${project.righted ? "right-[-11%]" : "left-[-11%]"}`}
       />
     </div>
   );

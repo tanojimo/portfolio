@@ -7,9 +7,7 @@
     "github": "https://github.com/tanojimo/Chronos-Schima",
     "demo": "https://tanojimo.github.io/Chronos-Schima/",
     "righted": false,
-    "tags": ["html.svg", "react.svg", "tailwind.svg"],
-    "tagSize": 4,
-    "tagNumber": 2
+    "tags": ["html.svg", "react.svg", "tailwind.svg"]
   },
   {
     "id": 2,
