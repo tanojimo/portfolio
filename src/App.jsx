@@ -3,6 +3,7 @@ import Hero from "./components/Hero";
 import Cards from "./components/Cards";
 import About from "./components/About";
 import Cta from "./components/Cta";
+import Footer from "./components/Footer";
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
       <Cards />
       <About />
       <Cta />
+      <Footer />
     </div>
   );
 }
