@@ -1,0 +1,17 @@
+const Cta = () => {
+  return (
+    <div className="w-full mt-10 px-3 py-4">
+      <div className="w-full h-60 bg-dark rounded-2xl flex flex-col items-center justify-center gap-1">
+        <h3 className="text-light text-4xl">Let's get in touch</h3>
+        <p className="text-light text-md w-55 text-center">
+          Software, Hardware. Ready for anything, anytime
+        </p>
+        <div className="text-light border-2 border-light rounded-lg px-7 py-1 mt-3 hover:text-dark active:text-dark hover:bg-light active:bg-light duration-75">
+          Email Me
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Cta;

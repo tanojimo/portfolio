@@ -1,6 +1,6 @@
 const About = () => {
   return (
-    <div className="mt-24 px-4 w-full h-40">
+    <div className="mt-24 px-4 w-full">
       <p className="text-2xl text-dark font-medium">About Me</p>
       <h3 className="text-4xl font-medium mt-3">Tanjim Rahman</h3>
       <p className="text-2xl text-dark">

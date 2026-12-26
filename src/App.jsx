@@ -2,6 +2,7 @@ import "./App.css";
 import Hero from "./components/Hero";
 import Cards from "./components/Cards";
 import About from "./components/About";
+import Cta from "./components/Cta";
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
       <Hero />
       <Cards />
       <About />
+      <Cta />
     </div>
   );
 }
