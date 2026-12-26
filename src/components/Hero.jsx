@@ -18,7 +18,9 @@ const Hero = () => {
             alt=""
             className="crane absolute -z-10 -top-270"
           />
-          <div className="pfp absolute w-full h-full bg-dark sm:bg-red-600 md:bg-green-600 lg:bg-orange-600 xl:bg-violet-600 2xl:bg-blue-600 rounded-3xl -top-122"></div>
+          <div className="pfp absolute w-full h-full bg-dark sm:bg-red-600 md:bg-green-600 lg:bg-orange-600 xl:bg-violet-600 2xl:bg-blue-600 rounded-3xl -top-122 overflow-hidden">
+            <img src="/heroImg.jpg" alt="" className="scale-[130%]" />
+          </div>
         </div>
       </div>
     </div>
