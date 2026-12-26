@@ -3,7 +3,11 @@ const About = () => {
     <div className="mt-24 px-4 w-full flex items-center xl:justify-center gap-10">
       <div>
         <div className="h-70 w-53 bg-dark rounded-2xl overflow-hidden hidden xl:block">
-          <img src="/aboutImg.jpg" alt="" className="w-full h-full" />
+          <img
+            src={`${import.meta.env.BASE_URL}/aboutImg.jpg`}
+            alt=""
+            className="w-full h-full"
+          />
         </div>
       </div>
       <div>

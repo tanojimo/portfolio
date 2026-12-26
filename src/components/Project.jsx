@@ -19,7 +19,7 @@ const Project = ({ project }) => {
             className="absolute -rotate-10 -left-11 -top-17 w-40 h-40 rounded-xl cursor-pointer"
           >
             <img
-              src={project.img}
+              src={`${import.meta.env.BASE_URL}${project.img}`}
               alt=""
               className="w-full h-full object-cover rounded-xl"
             />
@@ -27,7 +27,7 @@ const Project = ({ project }) => {
           <div className="flex gap-4 pl-4 pb-3 items-center">
             {project.tags.map((img, i) => (
               <img
-                src={`/tags/${img}`}
+                src={`${import.meta.env.BASE_URL}tags/${img}`}
                 alt=""
                 className={
                   project.tagNumber === i

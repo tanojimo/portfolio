@@ -14,12 +14,16 @@ const Hero = () => {
       <div className="order-1 lg:order-2 flex justify-center lg:justify-end items-end lg:items-center pb-20 lg:pb-0">
         <div className="relative w-40 h-40 flex flex-col justify-center items-center">
           <img
-            src="/crane.svg"
+            src={`${import.meta.env.BASE_URL}crane.svg`}
             alt=""
             className="crane absolute -z-10 -top-270"
           />
-          <div className="pfp absolute w-full h-full bg-dark sm:bg-red-600 md:bg-green-600 lg:bg-orange-600 xl:bg-violet-600 2xl:bg-blue-600 rounded-3xl -top-122 overflow-hidden">
-            <img src="/heroImg.jpg" alt="" className="scale-[130%]" />
+          <div className="pfp absolute w-full h-full bg-dark rounded-3xl -top-122 overflow-hidden">
+            <img
+              src={`${import.meta.env.BASE_URL}heroImg.jpg`}
+              alt=""
+              className="scale-[130%]"
+            />
           </div>
         </div>
       </div>
