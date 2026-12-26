@@ -16,6 +16,8 @@ Finally there's a footer section with my socials and copyright information
 
 ### Screenshots
 
+<img width="1903" height="921" alt="image" src="https://github.com/user-attachments/assets/496d44cd-ee29-4541-b2a7-22fc0edf4cde" />
+
 ## Build with
 
 - HTML5
