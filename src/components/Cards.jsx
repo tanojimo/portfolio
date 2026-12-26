@@ -4,7 +4,7 @@ import Project from "./Project";
 const Cards = () => {
   return (
     <div className="min-h-screen w-full flex flex-col gap-35 overflow-x-clip">
-      <h2 className="text-4xl text-center">My Projects</h2>
+      <h2 className="text-5xl text-center">My Projects</h2>
       {projects.map((project) => (
         <Project key={project.id} project={project} />
       ))}

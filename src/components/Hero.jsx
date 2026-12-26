@@ -1,16 +1,18 @@
 const Hero = () => {
   return (
-    <div className="min-h-screen h-screen w-full px-5 py-20 grid grid-rows-2">
-      <div className="order-2 flex flex-col items-center gap-3 min-w-0">
+    <div className="min-h-screen h-screen w-full px-5 py-20 grid grid-rows-2 lg:grid-cols-2 lg:grid-rows-none">
+      <div className="order-2 lg:order-1 flex flex-col items-center lg:items-start lg:justify-center gap-3 min-w-0">
         <div className="w-full min-w-0">
-          <h1 className="wrap-break-word text-center text-5xl text-black">
+          <h1 className="wrap-break-word text-center text-5xl text-black lg:heroText">
             Hello, I am Tanjim Rahman
           </h1>
         </div>
-        <p className="text-xl text-dark">Student | Programmer | Maker</p>
+        <p className="text-xl text-dark lg:ml-2">
+          Student | Programmer | Maker
+        </p>
       </div>
-      <div className="flex justify-center items-end pb-20">
-        <div className="order-1 relative w-40 h-40 flex flex-col justify-center items-center">
+      <div className="order-1 lg:order-2 flex justify-center items-end lg:items-center pb-20 lg:pb-0">
+        <div className="relative w-40 h-40 flex flex-col justify-center items-center">
           <img
             src="/crane.svg"
             alt=""

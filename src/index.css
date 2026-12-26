@@ -32,7 +32,7 @@ body {
   animation: pfpDown 1s ease-out forwards;
 }
 
-.heroText {
+@utility heroText {
   padding-right: 4px;
   border-right: 5px solid;
   width: 100%;
