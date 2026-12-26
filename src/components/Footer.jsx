@@ -4,7 +4,7 @@ const Footer = () => {
       <div className="h-full flex flex-col gap-1 justify-center">
         <h3 className="text-xl">Socials</h3>
         <div className="flex gap-4">
-          <a href="">
+          <a href="https://www.facebook.com/Tanojimo/">
             <svg
               width="9"
               viewBox="0 0 7 15"
@@ -17,7 +17,7 @@ const Footer = () => {
               />
             </svg>
           </a>
-          <a href="">
+          <a href="https://www.instagram.com/tanojimo/">
             <svg
               width="20"
               viewBox="0 0 15 15"
@@ -38,7 +38,7 @@ const Footer = () => {
               />
             </svg>
           </a>
-          <a href="">
+          <a href="https://github.com/tanojimo">
             <svg
               width="20"
               viewBox="0 0 15 15"

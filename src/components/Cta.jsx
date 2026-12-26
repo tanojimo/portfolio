@@ -6,9 +6,12 @@ const Cta = () => {
         <p className="text-light text-md w-55 text-center">
           Software, Hardware. Ready for anything, anytime
         </p>
-        <div className="text-light border-2 border-light rounded-lg px-7 py-1 mt-3 hover:text-dark active:text-dark hover:bg-light active:bg-light duration-75">
+        <a
+          href="mailto:tanjimrahman2008@gmail.com"
+          className="text-light border-2 border-light rounded-lg px-7 py-1 mt-3 hover:text-dark active:text-dark hover:bg-light active:bg-light duration-75 cursor-pointer select-none"
+        >
           Email Me
-        </div>
+        </a>
       </div>
     </div>
   );
