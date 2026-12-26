@@ -62,7 +62,7 @@ const Project = ({ project }) => {
       <img
         src="/conveyor.svg"
         alt=""
-        className={`w-200 absolute ${project.righted ? "right-[-11%] sm:right-[-30%] md:right-[-40%] lg:right-[-30%] xl:right-[-26%]" : "left-[-11%] sm:left-[-25%] md:left-[-35%] lg:left-[-30%] xl:left-[-23%]"}`}
+        className={`w-200 absolute ${project.righted ? "right-[-11%] sm:right-[-30%] md:right-[-40%] lg:right-[-30%] xl:right-[-26%] 2xl:right-[-19%]" : "left-[-11%] sm:left-[-25%] md:left-[-35%] lg:left-[-30%] xl:left-[-23%] 2xl:left-[-20%]"}`}
       />
     </div>
   );
