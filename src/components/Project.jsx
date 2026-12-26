@@ -41,7 +41,7 @@ const Project = ({ project }) => {
           </div>
         </div>
         <div className="col-span-3 flex flex-col justify-center">
-          <h3 className="text-xl font-bold">{project.name}</h3>
+          <h3 className="text-xl font-bold tracking-wider">{project.name}</h3>
           <p className="text-sm text-dark w-50">{project.description}</p>
           <div className="flex gap-2 mt-3">
             <a
@@ -62,7 +62,7 @@ const Project = ({ project }) => {
       <img
         src="/conveyor.svg"
         alt=""
-        className={`w-200 absolute ${project.righted ? "right-[-11%] sm:right-[-30%] md:right-[-40%] lg:right-[-30%]" : "left-[-11%] sm:left-[-25%] md:left-[-35%] lg:left-[-30%]"}`}
+        className={`w-200 absolute ${project.righted ? "right-[-11%] sm:right-[-30%] md:right-[-40%] lg:right-[-30%] xl:right-[-26%]" : "left-[-11%] sm:left-[-25%] md:left-[-35%] lg:left-[-30%] xl:left-[-23%]"}`}
       />
     </div>
   );
