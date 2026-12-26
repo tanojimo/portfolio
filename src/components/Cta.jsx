@@ -1,6 +1,6 @@
 const Cta = () => {
   return (
-    <div className="w-full mt-10 px-3 py-4">
+    <div className="w-full mt-10 px-3 md:px-6 py-4">
       <div className="w-full h-60 bg-dark rounded-2xl flex flex-col items-center justify-center gap-1">
         <h3 className="text-light text-4xl">Let's get in touch</h3>
         <p className="text-light text-md w-55 text-center">
