@@ -5,10 +5,10 @@ const Project = ({ project }) => {
   return (
     <div ref={ref} className="card relative">
       <div
-        className={`relative grid grid-cols-5 w-[83%] h-40 bg-light rounded-xl mb-2 duration-1000 transition-transform hover:-translate-y-5 ${
+        className={`relative grid grid-cols-5 w-[83%] sm:w-100 h-40 bg-light rounded-xl mb-2 duration-1000 transition-transform hover:-translate-y-5 ${
           project.righted
             ? `ml-auto mr-32 ${
-                visible ? "translate-x-15" : "translate-x-[110vw]"
+                visible ? "translate-x-26" : "translate-x-[110vw]"
               }`
             : `ml-32 ${visible ? "-translate-x-15" : "translate-x-[-110vw]"}`
         }`}
@@ -62,7 +62,7 @@ const Project = ({ project }) => {
       <img
         src="/conveyor.svg"
         alt=""
-        className={`w-300 absolute ${project.righted ? "right-[-11%]" : "left-[-11%]"}`}
+        className={`w-300 absolute ${project.righted ? "right-[-11%] sm:right-[-30%]" : "left-[-11%] sm:left-[-25%]"}`}
       />
     </div>
   );
